@@ -1,0 +1,21 @@
+.h2{
+    background-color: bisque;
+    text-align: center;
+    border-radius: 10px;
+}
+.div{
+    background-color: black;
+    text-align: center;
+}
+.b{
+    color: yellow;
+    text-align: center;
+
+}
+.vidio{
+    text-align: center;
+}
+.button{
+    background-color: green;
+    border: 10px;
+}
